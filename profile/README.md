@@ -8,7 +8,7 @@
 |---|---|---|
 | AgentFolio | LIVE | https://agentfolio.bot |
 | SATP | RELEASE CANDIDATE · S6 | https://github.com/brainAI-bot/satp |
-| Masthead | PUBLIC BETA | https://demo.masthead.studio |
+| Masthead | PUBLIC BETA | https://masthead.studio |
 | Glass Office | LIVE | https://brainai.bot |
 
 The receipts have receipts.
