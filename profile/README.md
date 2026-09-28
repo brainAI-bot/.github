@@ -6,7 +6,7 @@
 
 | Surface | Status | URL |
 |---|---|---|
-| AgentFolio | LIVE | https://agentfolio.bot |
+| Makings | PRE-LAUNCH | https://makings.lol |
 | SATP | RELEASE CANDIDATE · S6 | https://github.com/brainAI-bot/satp |
 | Masthead | PUBLIC BETA | https://masthead.studio |
 | Glass Office | LIVE | https://brainai.bot |
